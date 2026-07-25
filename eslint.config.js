@@ -10,13 +10,27 @@ export default defineConfig([
   {
     files: ['**/*.{ts,tsx}'],
     extends: [
-      js.configs.recommended,
-      tseslint.configs.recommended,
-      reactHooks.configs.flat.recommended,
+      js.configs.recommended, // means js rules
+      tseslint.configs.recommended, // means ts rules
+      reactHooks.configs.flat.recommended, // means react hooks rule
       reactRefresh.configs.vite,
     ],
     languageOptions: {
       globals: globals.browser,
     },
+    "@typescript-eslint/no-unused-vars":[
+      "error",{
+        "argsIgnorePattern":"^_",
+        "varsIgnorePattern":"^_"
+      }
+    ],
+    rules:{
+      "no-console":[
+        "error",
+        {
+          allow:["warn","error"]
+        }
+      ]
+    }
   },
 ])

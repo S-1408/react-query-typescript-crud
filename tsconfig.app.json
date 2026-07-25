@@ -15,6 +15,9 @@
     "moduleDetection": "force",
     "noEmit": true,
     "jsx": "react-jsx",
+    "paths":{
+      "@/*":["./src/*"]
+    },
 
     /* Linting */
     "noUnusedLocals": true,
@@ -24,3 +27,24 @@
   },
   "include": ["src"]
 }
+
+
+
+// "compilerOptions": {
+//     "target":"es2022", // which js version ts generate
+//     "strict":true, // it enable strick type checking
+//     "module":"esnext",
+//     "jsx":"react-jsx", 
+//     "moduleResolution": "bundler", // it tell typescript how to find imported files. why bundler bcz Vite is bundler
+//     "paths": {
+//       "@/*":["./src/*"] // paths create path aliases. We use @as alias for the src folder so imports are shorter and easier to maintain
+//     }
+//   }
+
+
+// Module - a file that import export something called module
+// ESNext - it tells typescript to keep the modern import/export syntax
+// instead of converting --- import React from "react"; to const React = require("react"); it leave as it is bcz vite handle it
+
+//     "jsx":"react-jsx", // it tell typesript how to transform JSX if you write <Button/> ts convery into js and it become as React.createElement(Button)
+// react-js enables the new transform. it menas i dont need to import React in every component just to use JSX.

@@ -42,6 +42,30 @@ export default defineConfig([
   },
 ])
 
+Final Project Architecture
+
+
+src/
+├── app/
+├── shared/
+│   ├── api/
+│   ├── auth/
+│   ├── config/
+│   ├── errors/
+│   ├── hooks/
+│   ├── lib/
+│   ├── types/
+│   ├── ui/
+│   └── utils/
+│
+├── features/
+│   ├── auth/
+│   ├── users/
+│   ├── dashboard/
+│   └── products/
+│
+├── routes/
+└── main.tsx
 ```
 
 You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
